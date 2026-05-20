@@ -9,4 +9,7 @@ reports/*.json
 reports/*.csv
 data/raw/*.csv
 data/processed/*.csv
+streamlit.err.log
+streamlit.out.log
+streamlit.pid
 
